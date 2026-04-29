@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 import './App.css'
+import profilePhoto from './assets/passsport size photo - Copy.jpeg'
 
 /* ===== SCROLL ANIMATION HOOK ===== */
 function useScrollAnimation() {
@@ -444,27 +445,16 @@ function About() {
             </div>
           </div>
           <div className="about-visual animate-on-scroll">
-            <div className="about-card-stack">
-              <div className="code-card card-3d-hover">
-                <div className="code-card-dots">
-                  <span></span><span></span><span></span>
-                </div>
-                <div className="code-line"><span className="bracket">{'{'}</span></div>
-                <div className="code-line">&nbsp;&nbsp;<span className="key">"name"</span>: <span className="string">"Saran Kumar M"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;<span className="key">"role"</span>: <span className="string">"QA Automation Engineer"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;<span className="key">"location"</span>: <span className="string">"Chennai, India"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;<span className="key">"skills"</span>: [</div>
-                <div className="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span className="string">"Selenium + Java"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span className="string">"BDD Cucumber"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span className="string">"TestNG"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span className="string">"API Testing"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span className="string">"Playwright"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span className="string">"JIRA, Git, Jenkins"</span></div>
-                <div className="code-line">&nbsp;&nbsp;],</div>
-                <div className="code-line">&nbsp;&nbsp;<span className="key">"passion"</span>: <span className="string">"Quality Automation"</span>,</div>
-                <div className="code-line">&nbsp;&nbsp;<span className="key">"status"</span>: <span className="string">"🟢 Open to Work"</span></div>
-                <div className="code-line"><span className="bracket">{'}'}</span></div>
-              </div>
+            {/* Profile Photo */}
+            <div className="about-photo-wrapper">
+              <div className="about-photo-ring"></div>
+              <div className="about-photo-glow"></div>
+              <img
+                src={profilePhoto}
+                alt="Saran Kumar M"
+                className="about-photo"
+              />
+              <div className="about-photo-badge">QA Engineer</div>
             </div>
           </div>
         </div>

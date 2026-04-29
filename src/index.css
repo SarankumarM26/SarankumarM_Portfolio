@@ -983,61 +983,85 @@ a { text-decoration: none; color: inherit; }
 .about-visual {
   position: relative;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
+  gap: 28px;
 }
 
-.about-card-stack {
+.about-photo-wrapper {
   position: relative;
-  width: 100%;
-  max-width: 400px;
+  width: 340px;
+  height: 340px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.code-card {
+.about-photo-glow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: var(--accent-gradient);
+  filter: blur(50px);
+  opacity: 0.4;
+  border-radius: 50%;
+  z-index: 0;
+  animation: pulseGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes pulseGlow {
+  0% { opacity: 0.3; transform: scale(0.95); }
+  100% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.about-photo-ring {
+  position: absolute;
+  width: 296px;
+  height: 296px;
+  border-radius: 50%;
+  background: var(--accent-gradient);
+  z-index: 1;
+  animation: spin 6s linear infinite;
+}
+
+.about-photo {
+  position: relative;
+  width: 288px;
+  height: 288px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%; /* usually focuses better on the face */
+  z-index: 2;
+  border: 4px solid var(--bg-primary); 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.about-photo-wrapper:hover .about-photo {
+  transform: scale(1.05);
+}
+
+.about-photo-badge {
+  position: absolute;
+  bottom: 15px;
   background: var(--bg-secondary);
   border: 1px solid var(--border-glass);
-  border-radius: var(--radius-lg);
-  padding: 28px;
-  font-family: 'Courier New', monospace;
+  padding: 8px 20px;
+  border-radius: 30px;
   font-size: 0.85rem;
-  position: relative;
-  overflow: hidden;
+  font-weight: 600;
+  color: var(--text-primary);
+  backdrop-filter: blur(10px);
+  z-index: 3;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  letter-spacing: 0.5px;
 }
 
-.code-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 40px;
-  background: rgba(255,255,255,0.03);
-  border-bottom: 1px solid var(--border-glass);
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
-
-.code-card-dots {
-  display: flex;
-  gap: 6px;
-  margin-bottom: 24px;
-  position: relative;
-  z-index: 1;
-}
-
-.code-card-dots span {
-  width: 10px; height: 10px;
-  border-radius: 50%;
-}
-
-.code-card-dots span:nth-child(1) { background: #ff5f57; }
-.code-card-dots span:nth-child(2) { background: #ffbd2e; }
-.code-card-dots span:nth-child(3) { background: #28c840; }
-
-.code-line {
-  margin-bottom: 6px;
-  color: var(--text-secondary);
-}
-
-.code-line .key { color: var(--accent-tertiary); }
-.code-line .string { color: var(--accent-emerald); }
-.code-line .bracket { color: var(--text-muted); }
 
 /* ===== EXPERIENCE TIMELINE ===== */
 .timeline {
