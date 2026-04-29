@@ -304,7 +304,10 @@ function Hero() {
               <span className="btn-shine"></span>
             </a>
             <a href="#projects" className="btn-outline btn-3d-outline">
-              <span className="btn-content">⬡ View Projects</span>
+              <span className="btn-content">⭡ View Projects</span>
+            </a>
+            <a href="https://www.linkedin.com/in/sarankumar-m26/" target="_blank" rel="noopener noreferrer" className="btn-linkedin btn-3d-outline">
+              <span className="btn-content">in LinkedIn</span>
             </a>
           </div>
 
@@ -772,6 +775,13 @@ function Contact() {
               <div className="contact-card-info">
                 <div className="contact-card-label">Phone</div>
                 <div className="contact-card-value">+91 90875 65902</div>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/sarankumar-m26/" target="_blank" rel="noopener noreferrer" className="contact-card card-3d-hover" id="contact-linkedin">
+              <div className="contact-card-icon contact-card-icon--linkedin">in</div>
+              <div className="contact-card-info">
+                <div className="contact-card-label">LinkedIn</div>
+                <div className="contact-card-value">sarankumar-m26</div>
               </div>
             </a>
             <div className="contact-card card-3d-hover" id="contact-location">

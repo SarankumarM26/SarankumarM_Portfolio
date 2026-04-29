@@ -594,6 +594,32 @@ a { text-decoration: none; color: inherit; }
   box-shadow: 0 8px 25px rgba(99, 102, 241, 0.2);
 }
 
+.btn-linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  background: transparent;
+  color: #0a66c2;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: 1px solid #0a66c2;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  font-family: var(--font-body);
+  backdrop-filter: blur(10px);
+  transform-style: preserve-3d;
+  letter-spacing: 0.3px;
+}
+
+.btn-linkedin:hover {
+  background: rgba(10, 102, 194, 0.12);
+  transform: perspective(500px) translateY(-3px) rotateX(5deg);
+  box-shadow: 0 8px 25px rgba(10, 102, 194, 0.25);
+  border-color: #0a66c2;
+}
+
 /* ===== SCROLL INDICATOR ===== */
 .scroll-indicator {
   display: flex;
@@ -1435,6 +1461,16 @@ a { text-decoration: none; color: inherit; }
   border-radius: var(--radius-sm);
   font-size: 1.2rem;
   flex-shrink: 0;
+}
+
+.contact-card-icon--linkedin {
+  background: rgba(10, 102, 194, 0.12);
+  color: #0a66c2;
+  font-size: 1.05rem;
+  font-weight: 900;
+  font-family: var(--font-heading);
+  letter-spacing: -0.5px;
+  border: 1px solid rgba(10, 102, 194, 0.25);
 }
 
 .contact-card-info { text-align: left; }
